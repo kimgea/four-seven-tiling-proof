@@ -11,6 +11,7 @@ python3 scripts/read_note.py | cmp - docs/pairs.txt
 python3 scripts/construction.py | cmp - docs/pairs.txt
 python3 scripts/audit.py --weights | cmp - docs/weights.txt
 python3 scripts/figure.py < docs/pairs.txt | cmp - docs/plate.svg
+python3 scripts/mosaic.py < docs/pairs.txt | cmp - docs/mosaic.svg
 python3 scripts/test_certificate.py
 if [[ ${1-} == --search ]]; then
     tmp=$(mktemp -d)

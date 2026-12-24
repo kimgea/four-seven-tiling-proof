@@ -2,7 +2,11 @@
 
 **A 150 × 364 rectangle can be tiled by 840 pairs if a shared vertex counts as touching.** Each pair contains a 4 × 4 square and a 7 × 7 square. Exactly 806 pairs share a segment and 34 meet at a point.
 
-[Read the paper (PDF)](paper.pdf) · [Read the text version](docs/construction.md) · [Inspect the vector figure](docs/plate.svg)
+[Read the paper (PDF)](paper.pdf) · [Read the text version](docs/construction.md) · [Original technical figure](docs/plate.svg)
+
+![Landscape view of 840 colored pairs with diagonal marks at the 34 corner contacts](docs/mosaic.svg)
+
+[Enlarge the color figure](docs/mosaic.svg). As in [Friedman’s examples](https://erich-friedman.github.io/mathmagic/0520.html), each pair shares a color and its internal dividing line is hidden. A short diagonal mark identifies the two squares paired at a corner. The rectangle is rotated clockwise.
 
 | Question | Result | Evidence |
 |---|---|---|
